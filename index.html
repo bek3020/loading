@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      :root {
+        --color-primary: #230b59;
+        --color-secondary: #4840bb;
+        --color-neutral: #b7b7c0;
+        --color-white: #ffffff;
+        --color-black: #000000;
+
+        --container-max: 1344px;
+      }
+    </style>
+  </head>
+  <body class="font-sans">
+    <header>
+      <div
+        class="mx-auto w-full max-w-[var(--container-max)] px-4 py-4 flex items-center justify-between"
+      >
+        <div class="text-xl font-bold">
+          <img src="img/logo.png" alt="logo" />
+        </div>
+
+        <nav class="hidden md:flex space-x-6">
+          <a href="#" class="hover:text-[var(--color-primary)]">Invest</a>
+          <a href="#" class="hover:text-[var(--color-primary)]">Cash</a>
+          <a href="#" class="hover:text-[var(--color-primary)]">Borrow</a>
+          <a href="#" class="hover:text-[var(--color-primary)]">Blog</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button
+            class="w-full sm:w-[100px] md:w-[120px] h-[47px] bg-[var(--color-secondary)] text-[var(--color-white)] border border-transparent hover:bg-inherit hover:text-[var(--color-primary)] hover:border-[var(--color-secondary)] transition-colors duration-200"
+          >
+            Log in
+          </button>
+
+          <button
+            class="w-full sm:w-[120px] md:w-[140px] h-[47px] bg-[var(--color-secondary)] text-[var(--color-white)] border border-transparent hover:bg-inherit hover:text-[var(--color-neutral)] hover:border-[var(--color-secondary)] transition-colors duration-200"
+          >
+            Get started
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="py-8">
+      <div class="mx-auto w-full max-w-[var(--container-max)] px-4">
+        <div
+          class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-[32px]"
+        >
+          <img
+            class="w-full md:max-w-[745px] md:min-h-[559px] object-cover"
+            src="img/hero.png"
+            alt="hero"
+          />
+          <div class="flex flex-col gap-6 md:gap-10">
+            <h1
+              class="font-normal text-3xl md:text-5xl text-[var(--color-primary)]"
+            >
+              Make wealth <br />
+              your own.
+            </h1>
+
+            <p
+              class="font-normal text-base md:text-lg text-[var(--color-primary)]"
+            >
+              Personalized, Automated, Effortless <br />
+              Investing and Savings.
+            </p>
+            <button
+              class="w-full sm:w-[150px] md:w-[180px] h-[47px] bg-[var(--color-secondary)] text-[var(--color-white)] border border-transparent hover:bg-inherit hover:text-[var(--color-neutral)] hover:border-[var(--color-secondary)] transition-colors duration-200"
+            >
+              Get started
+            </button>
+          </div>
+        </div>
+        <div class="flex items-center gap-[123px] md:flex flex-wrap gap-[20px]">
+          <div class="flex flex-col gap-[12px]">
+            <img src="img/vector1.png" alt="" />
+            <div>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                Best Robo-advisor, 2019
+              </p>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                Best Cash Management App, 2020
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[12px]">
+            <img src="img/vector2.png" alt="" />
+            <div>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                Best Robo-advisor, 2020
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[12px]">
+            <h1
+              class="font-normal text-base md:text-2xl text-[var(--color-primary)]"
+            >
+              450K+
+            </h1>
+            <div>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                Trusted clients
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[12px]">
+            <h1
+              class="font-normal text-base md:text-2xl text-[var(--color-primary)]"
+            >
+              $26B+
+            </h1>
+            <div>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                In client funds
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[12px]">
+            <h1
+              class="font-normal text-base md:text-2xl text-[var(--color-primary)]"
+            >
+              4.9
+            </h1>
+            <div>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                Apple App
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[12px]">
+            <h1
+              class="font-normal text-base md:text-2xl text-[var(--color-primary)]"
+            >
+              4.5
+            </h1>
+            <div>
+              <p
+                class="font-normal text-base md:text-xs text-[var(--color-primary)]"
+              >
+                Google Play
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="w-full bg-white">
+      <div class="max-w-[1344px] mx-auto px-6 py-16 space-y-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+          <div class="space-y-6">
+            <h2
+              class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#230b59] leading-tight"
+            >
+              Investing isn’t easy. <br />
+              We just make it feel that way.
+            </h2>
+            <p class="text-[#4840bb] max-w-md">
+              Let us customize a portfolio just for you or build it yourself,
+              and our powerful automation will make the most of your
+              investments, optimizing your performance and helping lower your
+              taxes.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <a
+                href="#"
+                class="px-6 py-3 rounded-md bg-[#4840bb] text-white font-medium hover:bg-[#230b59] transition"
+              >
+                Start investing
+              </a>
+              <a
+                href="#"
+                class="px-6 py-3 rounded-md text-[#4840bb] border border-[#4840bb] hover:bg-[#4840bb] hover:text-white transition"
+              >
+                Learn more
+              </a>
+            </div>
+          </div>
+
+          <div class="relative flex justify-center">
+            <img
+              src="img/phone.png"
+              alt="App Mockup"
+              class="w-[260px] sm:w-[300px] md:w-[360px] lg:w-[420px] drop-shadow-2xl"
+            />
+
+            <div
+              class="absolute -right-6 sm:-right-10 top-6 sm:top-10 bg-white text-black shadow-lg rounded-xl p-3 sm:p-4 w-48 sm:w-56 text-xs sm:text-sm"
+            >
+              <span class="block font-semibold text-[#4840bb] mb-1"
+                >WEALTHFRONT</span
+              >
+              <p>We saved you $78.11 on your taxes.</p>
+            </div>
+
+            <div
+              class="absolute -right-6 sm:-right-10 top-32 sm:top-44 bg-white text-black shadow-lg rounded-xl p-3 sm:p-4 w-48 sm:w-56 text-xs sm:text-sm"
+            >
+              <span class="block font-semibold text-[#4840bb] mb-1"
+                >WEALTHFRONT</span
+              >
+              <p>We automatically invested your $500 deposit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-10">
+          <div
+            class="flex flex-col sm:flex-row items-center justify-center gap-6"
+          >
+            <img
+              class="w-full max-w-[280px] sm:max-w-[306px] h-auto object-cover"
+              src="img/card.png"
+              alt="card"
+            />
+            <img
+              class="w-full max-w-[280px] sm:max-w-[303px] h-auto object-cover"
+              src="img/phon2.png"
+              alt="phone2"
+            />
+          </div>
+          <div class="flex flex-col gap-6">
+            <h1
+              class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#230b59]"
+            >
+              Everyday cash, designed to build long-term wealth.
+            </h1>
+            <p class="text-[#4840bb]">
+              Our Cash account, offered with Green Dot Bank, lets you automate
+              your savings, so you can pay bills, withdraw from 19,000+ ATMs,
+              and invest your extra cash in seconds to keep building your
+              future.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button
+                class="px-6 py-3 bg-[var(--color-secondary)] text-[var(--color-white)] border border-transparent hover:bg-transparent hover:text-[var(--color-primary)] hover:border-[var(--color-secondary)] transition-colors duration-200"
+              >
+                Log in
+              </button>
+
+              <button
+                class="px-6 py-3 bg-[var(--color-secondary)] text-[var(--color-white)] border border-transparent hover:bg-transparent hover:text-[var(--color-neutral)] hover:border-[var(--color-secondary)] transition-colors duration-200"
+              >
+                Get started
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[var(--color-secondary)] w-full">
+      <div
+        class="max-w-[1344px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10 px-6 py-20"
+      >
+        <div class="space-y-6">
+          <h1 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+            Saving and investing. <br />All while you’re relaxing.
+          </h1>
+          <p class="text-[var(--color-neutral)] max-w-md">
+            Tell us what you’re saving for, and we’ll automatically set aside
+            extra cash to hit your goals. And since we connect with all your
+            accounts, you only need one app to watch your wealth grow.
+          </p>
+        </div>
+
+        <div class="flex justify-center md:justify-end">
+          <img
+            src="img/sec4.png"
+            alt="App mockup"
+            class="w-[350px] md:w-[420px]"
+          />
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
